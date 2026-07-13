@@ -1,0 +1,35 @@
+[project]
+name = "task-manager-cism"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Igor.B", email = "goodzer53@gmail.com"}
+]
+requires-python = "^3.12"
+dependencies = [
+    "pydantic (>=2.13.4,<3.0.0)",
+    "fastapi (>=0.139.0,<0.140.0)",
+    "pydantic-settings (>=2.14.2,<3.0.0)",
+    "sqlalchemy (>=2.0.51,<3.0.0)",
+    "asyncpg (>=0.31.0,<0.32.0)",
+    "alembic (>=1.18.5,<2.0.0)",
+    "celery (>=5.6.3,<6.0.0)",
+    "uvicorn (>=0.51.0,<0.52.0)"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=9.1.1,<10.0.0"
+pytest-asyncio = ">=1.4.0,<2.0.0"
+httpx = ">=0.28.1,<0.29.0"
+aiosqlite = ">=0.22.1,<0.23.0"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = "auto"
